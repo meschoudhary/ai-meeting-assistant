@@ -1,0 +1,11 @@
+
+# Speech-to-text
+transformers==4.57.6
+torch==2.14.0
+
+# Local LLM and LangChain
+langchain-core==1.7.6
+langchain-ollama==1.1.0
+
+# Web interface
+gradio==6.17.3
